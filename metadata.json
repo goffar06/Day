@@ -1,0 +1,6 @@
+{
+  "name": "เที่ยวไทย",
+  "description": "แอปพลิเคชันค้นหาสถานที่ท่องเที่ยว วางแผนทริป และเตรียมตัวเดินทาง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
